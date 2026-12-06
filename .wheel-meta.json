@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1127,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-102",
+  "project": "electrical-services-morayfield-budget-tips-3fe3710ade54f5a6524c",
+  "parent_t1_ref": "electricianmorayfield-150",
+  "node_role": "feeder",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical services morayfield budget tips",
+  "intended_url": "https://sitesau.github.io/electricianmorayfield-102/",
+  "tier": "T2",
+  "writeback_nonce": "f325e3e86d171179",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/electrical-services-morayfield-59baa514c38bab95636623d8de0537af/",
+      "anchor": "https://aumedia.neocities.org/electrical-services-morayfield-59baa514c38bab95636623d8de0537af/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
